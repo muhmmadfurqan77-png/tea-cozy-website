@@ -1,0 +1,48 @@
+body {
+    font-family: Helvetica;
+    font-size: 22px;
+    color: seashell;
+    background-color: black;
+    opacity: 0.9;
+    text-align: center;
+    margin: 0;
+}
+header {
+    height: 69px;
+    border-bottom: 1px solid seashell;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+    position: fixed;
+    width: 100%;
+    background-color: black;
+    z-index: 1;
+}
+.logo { height: 50px; }
+nav a { color: seashell; margin: 0 10px; text-decoration: underline; }
+.mission {
+    height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+}
+.mission-text { background-color: black; width: 100%; padding: 10px 0; }
+.tea { padding: 50px 0; }
+.tea-items { display: flex; flex-wrap: wrap; justify-content: center; }
+.item { margin: 10px; }
+.item img { height: 200px; width: 300px; }
+.locations {
+    height: 500px;
+    background-size: cover;
+    padding-top: 70px;
+}
+.location-boxes { display: flex; justify-content: center; }
+.box {
+    background-color: black;
+    width: 300px;
+    margin: 15px 20px;
+    opacity: 1;
+}
+footer { height: 200px; }
